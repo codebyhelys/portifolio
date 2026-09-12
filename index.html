@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Helys Gabriel — Desenvolvedor Backend Júnior</title>
+    <meta name="description" content="Portfólio de Helys Gabriel, desenvolvedor backend júnior focado em Python, Django e APIs REST.">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <nav class="navegacao">
+        <a href="#inicio" class="logo">helys<span>.dev</span></a>
+        <ul class="menu">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#stack">Stack</a></li>
+            <li><a href="#experiencia">Experiência</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <!-- HOME -->
+    <header id="inicio" class="hero">
+        <img src="./img/helys.jpg" alt="Foto de Helys Gabriel" class="avatar reveal">
+        <p class="eyebrow reveal">Olá, eu sou</p>
+        <h1 class="reveal">Helys Gabriel</h1>
+        <p class="role reveal">Desenvolvedor Backend Júnior <span class="separador">|</span> Python &amp; Django</p>
+        <p class="tagline reveal">
+            Construo APIs REST e sistemas back-end com foco em arquitetura,
+            performance e código fácil de manter.
+        </p>
+        <div class="hero-acoes reveal">
+            <a class="btn btn-primary" href="https://github.com/codebyhelys" target="_blank" rel="noopener">
+                GitHub
+            </a>
+            <a class="btn btn-outline" href="https://www.linkedin.com/in/helys-gabriel-silva-a5b4903a7/" target="_blank" rel="noopener">
+                LinkedIn
+            </a>
+            <a class="btn btn-ghost" href="#projetos">
+                Ver projetos →
+            </a>
+        </div>
+    </header>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="sobre">
+
+        <h2 class="section-titulo reveal">Sobre mim</h2>
+
+        <div class="sobre-grid reveal">
+
+            <div class="sobre-texto">
+                <p>
+                    Sou desenvolvedor backend, autodidata, com foco em Python e Django.
+                    Aprendo estudando por conta própria — cursos, documentação oficial e,
+                    principalmente, construindo projetos reais do início ao fim, incluindo
+                    um sistema de agendamento em produção para uma cliente real.
+                </p>
+                <p>
+                    Gosto de entender <em>por que</em> uma decisão de arquitetura foi tomada,
+                    não só de fazer o código funcionar. Isso significa separar responsabilidades
+                    (views, services, models), pensar em como os dados são modelados no banco
+                    antes de escrever a primeira migration, e me preocupar com o que acontece
+                    quando duas requisições concorrentes tentam fazer a mesma coisa.
+                </p>
+                <p>
+                    Atualmente busco minha primeira oportunidade como desenvolvedor backend
+                    júnior, para aplicar o que venho construindo sozinho dentro de um time,
+                    aprender com quem tem mais experiência e continuar evoluindo com feedback real.
+                </p>
+            </div>
+
+            <aside class="sobre-fatos">
+                <div class="fato">
+                    <span class="fato-label">Estudando</span>
+                    <span class="fato-valor">Python, Django e arquitetura de software — por conta própria</span>
+                </div>
+                <div class="fato">
+                    <span class="fato-label">Foco</span>
+                    <span class="fato-valor">Backend com Python/Django e APIs REST</span>
+                </div>
+                <div class="fato">
+                    <span class="fato-label">Tecnologias principais</span>
+                    <span class="fato-valor">Python · Django · DRF · PostgreSQL · Docker</span>
+                </div>
+                <div class="fato">
+                    <span class="fato-label">Busco</span>
+                    <span class="fato-valor">Primeira oportunidade como desenvolvedor backend júnior</span>
+                </div>
+            </aside>
+
+        </div>
+
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projetos" class="projetos">
+
+        <h2 class="section-titulo reveal">Projetos</h2>
+        <p class="section-sub reveal">Projetos reais, com código público no GitHub.</p>
+
+        <div class="projetos-grid reveal">
+
+            <!-- Projeto destaque -->
+            <article class="card-projeto destaque">
+                <div class="card-topo">
+                    <span class="card-tag-destaque">Em destaque</span>
+                    <a href="https://github.com/codebyhelys/BellasNailsEsmalteria" target="_blank" rel="noopener" class="card-link" aria-label="Ver repositório no GitHub">
+                        ↗
+                    </a>
+                </div>
+                <h3>Bellas Nail Designer</h3>
+                <p>
+                    Sistema de agendamento completo para uma esmalteria real: cliente marca
+                    horário sem precisar criar conta, e a dona tem um painel para confirmar,
+                    cancelar e gerenciar serviços e horários de funcionamento. Em produção.
+                </p>
+                <ul class="card-stack">
+                    <li>Django</li>
+                    <li>DRF</li>
+                    <li>SimpleJWT</li>
+                    <li>Next.js</li>
+                    <li>TypeScript</li>
+                    <li>PostgreSQL</li>
+                </ul>
+            </article>
+
+            <!-- Projeto 2 -->
+            <article class="card-projeto">
+                <div class="card-topo">
+                    <span class="card-tag">Arquitetura</span>
+                    <a href="https://github.com/codebyhelys/devarchitect-ai" target="_blank" rel="noopener" class="card-link" aria-label="Ver repositório no GitHub">
+                        ↗
+                    </a>
+                </div>
+                <h3>DevArchitect AI</h3>
+                <p>
+                    Base de um projeto maior, estruturada com Clean Architecture no backend
+                    (view → service → repository → model) e Next.js + TypeScript no frontend,
+                    tudo orquestrado com Docker Compose.
+                </p>
+                <ul class="card-stack">
+                    <li>Django</li>
+                    <li>DRF</li>
+                    <li>Next.js</li>
+                    <li>Docker</li>
+                </ul>
+            </article>
+
+            <!-- Projeto 3 -->
+            <article class="card-projeto">
+                <div class="card-topo">
+                    <span class="card-tag">Full stack</span>
+                    <a href="https://github.com/codebyhelys/cloud_store" target="_blank" rel="noopener" class="card-link" aria-label="Ver repositório no GitHub">
+                        ↗
+                    </a>
+                </div>
+                <h3>CloudStore</h3>
+                <p>
+                    Aplicação web para gerenciamento de uma loja de roupas: cadastro de
+                    produtos, autenticação de usuário com hash de senha e persistência em
+                    banco relacional via SQLAlchemy.
+                </p>
+                <ul class="card-stack">
+                    <li>Flask</li>
+                    <li>SQLAlchemy</li>
+                    <li>JavaScript</li>
+                </ul>
+            </article>
+
+            <!-- Projeto 4 -->
+            <article class="card-projeto">
+                <div class="card-topo">
+                    <span class="card-tag">Automação</span>
+                    <a href="https://github.com/codebyhelys/matricula_automatica" target="_blank" rel="noopener" class="card-link" aria-label="Ver repositório no GitHub">
+                        ↗
+                    </a>
+                </div>
+                <h3>Automação de Matrículas</h3>
+                <p>
+                    Ferramenta desktop que lê PDFs de matrícula, extrai os dados automaticamente
+                    e exporta tudo para planilhas Excel/CSV — elimina digitação manual repetitiva.
+                </p>
+                <ul class="card-stack">
+                    <li>Python</li>
+                    <li>CustomTkinter</li>
+                    <li>Pandas</li>
+                </ul>
+            </article>
+
+        </div>
+
+        <!-- ESTUDO DE CASO -->
+        <div class="caso reveal">
+
+            <div class="caso-cabecalho">
+                <h3>Estudo de caso — Bellas Nail Designer</h3>
+                <a href="https://github.com/codebyhelys/BellasNailsEsmalteria" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                    Ver repositório
+                </a>
+            </div>
+
+            <p class="caso-intro">
+                Como o sistema evita que dois clientes marquem o mesmo horário, e como os
+                dados fluem desde o navegador até o banco de dados.
+            </p>
+
+            <pre class="diagrama"><code>Cliente (navegador)
+      │
+      ▼
+Frontend — Next.js + TypeScript
+      │  fetch(NEXT_PUBLIC_API_URL)
+      ▼
+API REST — Django + DRF
+      │  JWT (SimpleJWT) protege rotas administrativas
+      ▼
+Views/ViewSets → regra de disponibilidade (availability.py)
+      │
+      ▼
+Models (ORM) — Appointment · Servico · WorkingHours · BlockedDate
+      │
+      ▼
+PostgreSQL (produção) · SQLite (desenvolvimento)</code></pre>
+
+            <div class="qa-grid">
+
+                <div class="qa">
+                    <h4>Por que Django?</h4>
+                    <p>
+                        Precisava de um admin pronto para a dona da esmalteria gerenciar
+                        serviços e agendamentos sem eu construir um painel do zero. O
+                        ecossistema com DRF + SimpleJWT resolve API REST e autenticação
+                        rapidamente, com pouco código de infraestrutura.
+                    </p>
+                </div>
+
+                <div class="qa">
+                    <h4>Como funciona a autenticação?</h4>
+                    <p>
+                        SimpleJWT gera um access token (8h) e um refresh token (7 dias) no
+                        login. Rotas administrativas — confirmar agendamento, gerenciar
+                        serviços e horários — exigem <code>IsAuthenticated</code>; criar um
+                        agendamento é público, porque o cliente final não deveria precisar
+                        de conta.
+                    </p>
+                </div>
+
+                <div class="qa">
+                    <h4>Como estruturou as aplicações?</h4>
+                    <p>
+                        O backend é dividido por domínio: <code>apps/scheduling</code>
+                        (agendamentos, horário de funcionamento, bloqueios de data) e
+                        <code>apps/services</code> (catálogo de serviços do salão), cada
+                        uma com seus próprios models, serializers, views e testes.
+                    </p>
+                </div>
+
+                <div class="qa">
+                    <h4>Como funciona o agendamento?</h4>
+                    <p>
+                        O endpoint <code>GET /api/disponibilidade/</code> recebe uma data e
+                        um serviço, cruza o horário de funcionamento do dia, bloqueios
+                        (feriados/folgas) e os agendamentos já existentes naquele dia, e
+                        devolve só os horários realmente livres, em slots de 30 minutos.
+                    </p>
+                </div>
+
+                <div class="qa">
+                    <h4>Como evita conflitos de horários?</h4>
+                    <p>
+                        Calcular a disponibilidade uma vez não basta — dois clientes podem
+                        tentar o mesmo horário ao mesmo tempo. Na criação do agendamento eu
+                        refaço essa checagem dentro de uma <code>transaction.atomic()</code>
+                        e valido de novo antes de salvar; se o horário foi ocupado nesse
+                        intervalo, a API responde <code>409 Conflict</code> em vez de criar
+                        um agendamento duplicado.
+                    </p>
+                </div>
+
+                <div class="qa">
+                    <h4>Como funciona o banco de dados?</h4>
+                    <p>
+                        Uso <code>dj_database_url</code> para apontar para SQLite em
+                        desenvolvimento e para PostgreSQL em produção sem mudar uma linha
+                        de código — só a variável <code>DATABASE_URL</code> muda entre os
+                        ambientes.
+                    </p>
+                </div>
+
+                <div class="qa qa-full">
+                    <h4>Como fez o deploy?</h4>
+                    <p>
+                        Backend no Railway — o <code>Procfile</code> roda as migrations no
+                        passo de release e sobe com <code>gunicorn</code> — com PostgreSQL
+                        também no Railway, e o frontend Next.js na Vercel. A comunicação
+                        entre os dois é só variável de ambiente
+                        (<code>NEXT_PUBLIC_API_URL</code>), com CORS restrito ao domínio da
+                        Vercel em produção.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="stack">
+
+        <h2 class="section-titulo reveal">Stack &amp; Competências</h2>
+
+        <div class="stack-grid reveal">
+
+            <div class="stack-categoria">
+                <h3>Backend</h3>
+                <ul>
+                    <li>Python</li>
+                    <li>Django</li>
+                    <li>Django REST Framework</li>
+                    <li>APIs REST</li>
+                    <li>JWT (SimpleJWT)</li>
+                </ul>
+            </div>
+
+            <div class="stack-categoria">
+                <h3>Banco de dados</h3>
+                <ul>
+                    <li>PostgreSQL</li>
+                    <li>SQLite</li>
+                    <li>SQL</li>
+                </ul>
+            </div>
+
+            <div class="stack-categoria">
+                <h3>Frontend</h3>
+                <ul>
+                    <li>React</li>
+                    <li>Next.js</li>
+                    <li>TypeScript</li>
+                </ul>
+            </div>
+
+            <div class="stack-categoria">
+                <h3>DevOps</h3>
+                <ul>
+                    <li>Docker</li>
+                    <li>Git</li>
+                    <li>GitHub</li>
+                </ul>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EXPERIÊNCIA -->
+    <section id="experiencia" class="experiencia">
+
+        <h2 class="section-titulo reveal">Experiência</h2>
+        <p class="section-sub reveal">
+            Ainda não trabalhei profissionalmente como desenvolvedor — o que tenho até
+            aqui é uma trajetória de projetos reais, cada um mais exigente que o anterior.
+        </p>
+
+        <ol class="linha-tempo reveal">
+
+            <li>
+                <span class="linha-tempo-data">Abr 2026</span>
+                <div class="linha-tempo-conteudo">
+                    <h3>Overview System</h3>
+                    <p>Primeiro sistema mais completo em Python, para gestão de produtos, vendas e finanças.</p>
+                </div>
+            </li>
+
+            <li>
+                <span class="linha-tempo-data">Mai 2026</span>
+                <div class="linha-tempo-conteudo">
+                    <h3>CloudStore</h3>
+                    <p>Primeira aplicação full stack (Flask + SQLAlchemy) para gerenciar uma loja de roupas.</p>
+                </div>
+            </li>
+
+            <li>
+                <span class="linha-tempo-data">Jun 2026</span>
+                <div class="linha-tempo-conteudo">
+                    <h3>Automação de Matrículas</h3>
+                    <p>Script em Python que lê PDFs de matrícula e exporta os dados para Excel automaticamente.</p>
+                </div>
+            </li>
+
+            <li>
+                <span class="linha-tempo-data">Jul 2026</span>
+                <div class="linha-tempo-conteudo">
+                    <h3>DevArchitect AI</h3>
+                    <p>Estudo aprofundado de arquitetura backend: Clean Architecture, Django + DRF + Next.js, Docker Compose.</p>
+                </div>
+            </li>
+
+            <li>
+                <span class="linha-tempo-data">Ago 2026 — em andamento</span>
+                <div class="linha-tempo-conteudo">
+                    <h3>Bellas Nail Designer</h3>
+                    <p>Sistema de agendamento real para uma cliente, com autenticação JWT e deploy em produção (Railway + Vercel).</p>
+                </div>
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contato">
+
+        <h2 class="section-titulo reveal">Contato</h2>
+        <p class="contato-texto reveal">
+            Interessado em oportunidades na área de desenvolvimento de software.
+        </p>
+
+        <div class="contato-grid reveal">
+
+            <a href="https://github.com/codebyhelys" target="_blank" rel="noopener" class="contato-card">
+                <span class="contato-icone">GH</span>
+                <span>
+                    <strong>GitHub</strong>
+                    <small>github.com/codebyhelys</small>
+                </span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/helys-gabriel-silva-a5b4903a7/" target="_blank" rel="noopener" class="contato-card">
+                <span class="contato-icone">in</span>
+                <span>
+                    <strong>LinkedIn</strong>
+                    <small>helys-gabriel-silva</small>
+                </span>
+            </a>
+
+            <a href="mailto:gs784409@gmail.com" class="contato-card">
+                <span class="contato-icone">@</span>
+                <span>
+                    <strong>E-mail</strong>
+                    <small>gs784409@gmail.com</small>
+                </span>
+            </a>
+
+        </div>
+
+    </section>
+
+    <footer class="rodape">
+        <p>Helys Gabriel — 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
