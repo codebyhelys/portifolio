@@ -6,28 +6,44 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Helys Gabriel — Desenvolvedor Full Stack Júnior</title>
     <meta name="description" content="Portfólio de Helys Gabriel, desenvolvedor full stack júnior focado em Python, Django, APIs REST e Next.js.">
+    <meta name="theme-color" content="#0a0a0b">
 
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Helys Gabriel — Desenvolvedor Full Stack Júnior">
+    <meta property="og:description" content="APIs REST e sistemas back-end com Python e Django, expandindo para o frontend com Next.js. Veja os projetos e estudos de caso.">
+
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0a0b'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='20' font-weight='700' text-anchor='middle' fill='%238b5cf6'%3Eh%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add("js");</script>
 </head>
 
 <body>
 
+    <a href="#conteudo" class="skip-link">Pular para o conteúdo</a>
+
     <!-- MENU -->
-    <nav class="navegacao">
+    <nav class="navegacao" aria-label="Principal">
         <a href="#inicio" class="logo">helys<span>.dev</span></a>
-        <ul class="menu">
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+            <span class="menu-toggle-barras" aria-hidden="true"></span>
+        </button>
+        <ul class="menu" id="menu">
             <li><a href="#inicio">Início</a></li>
             <li><a href="#sobre">Sobre</a></li>
             <li><a href="#projetos">Projetos</a></li>
             <li><a href="#stack">Stack</a></li>
             <li><a href="#experiencia">Experiência</a></li>
+            <li><a href="#contratar">Contratar</a></li>
             <li><a href="#contato">Contato</a></li>
         </ul>
     </nav>
 
+    <main id="conteudo">
+
     <!-- HOME -->
     <header id="inicio" class="hero">
-        <img src="./img/helys.jpg" alt="Foto de Helys Gabriel" class="avatar reveal">
+        <img src="./img/helys.jpg" alt="Foto de Helys Gabriel" class="avatar reveal" width="104" height="104" decoding="async">
         <p class="eyebrow reveal">Olá, eu sou</p>
         <h1 class="reveal">Helys Gabriel</h1>
         <p class="role reveal">Desenvolvedor Full Stack Júnior <span class="separador">|</span> Python &amp; Django</p>
@@ -35,6 +51,10 @@
             Construo APIs REST e sistemas back-end com Python e Django, e venho expandindo
             para o frontend com Next.js — sempre com foco em arquitetura, performance e
             código fácil de manter.
+        </p>
+        <p class="disponibilidade reveal">
+            <span class="ponto" aria-hidden="true"></span>
+            Aberto a oportunidades como desenvolvedor júnior
         </p>
         <div class="hero-acoes reveal">
             <a class="btn btn-primary" href="https://github.com/codebyhelys" target="_blank" rel="noopener">
@@ -61,7 +81,7 @@
                     Sou desenvolvedor backend, autodidata, com foco em Python e Django.
                     Aprendo estudando por conta própria — cursos, documentação oficial e,
                     principalmente, construindo projetos reais do início ao fim, incluindo
-                    um sistema de agendamento em produção para uma cliente real.
+                    um sistema de agendamento completo, com deploy, para uma cliente real.
                 </p>
                 <p>
                     Gosto de entender <em>por que</em> uma decisão de arquitetura foi tomada,
@@ -113,14 +133,15 @@
                 <div class="card-topo">
                     <span class="card-tag-destaque">Em destaque</span>
                     <a href="https://github.com/codebyhelys/BellasNailsEsmalteria" target="_blank" rel="noopener" class="card-link" aria-label="Ver repositório no GitHub">
-                        ↗
+                        Código ↗
                     </a>
                 </div>
                 <h3>Bellas Nail Designer</h3>
                 <p>
                     Sistema de agendamento completo para uma esmalteria real: cliente marca
                     horário sem precisar criar conta, e a dona tem um painel para confirmar,
-                    cancelar e gerenciar serviços e horários de funcionamento. Em produção.
+                    cancelar e gerenciar serviços e horários de funcionamento. Deploy na
+                    Railway + Vercel (desativado no momento).
                 </p>
                 <ul class="card-stack">
                     <li>Django</li>
@@ -130,48 +151,55 @@
                     <li>TypeScript</li>
                     <li>PostgreSQL</li>
                 </ul>
+                <a href="#caso" class="card-caso-link">Ler estudo de caso ↓</a>
             </article>
 
             <!-- Projeto 2 -->
             <article class="card-projeto">
                 <div class="card-topo">
-                    <span class="card-tag">Arquitetura</span>
-                    <a href="https://github.com/codebyhelys/devarchitect-ai" target="_blank" rel="noopener" class="card-link" aria-label="Ver repositório no GitHub">
-                        ↗
+                    <span class="card-tag">Full stack</span>
+                    <a href="https://github.com/codebyhelys/Avaliacoes" target="_blank" rel="noopener" class="card-link" aria-label="Ver repositório no GitHub">
+                        Código ↗
                     </a>
                 </div>
-                <h3>DevArchitect AI</h3>
+                <h3>Avaliações</h3>
                 <p>
-                    Base de um projeto maior, estruturada com Clean Architecture no backend
-                    (view → service → repository → model) e Next.js + TypeScript no frontend,
-                    tudo orquestrado com Docker Compose.
+                    Gestão de alunos, disciplinas, avaliações e questionários. API REST em
+                    Django com autenticação por token e permissões (leitura pública, escrita
+                    só para staff) e frontend em Next.js com testes automatizados.
                 </p>
                 <ul class="card-stack">
                     <li>Django</li>
                     <li>DRF</li>
                     <li>Next.js</li>
-                    <li>Docker</li>
+                    <li>TypeScript</li>
+                    <li>Tailwind</li>
+                    <li>Vitest</li>
                 </ul>
             </article>
 
             <!-- Projeto 3 -->
             <article class="card-projeto">
                 <div class="card-topo">
-                    <span class="card-tag">Full stack</span>
-                    <a href="https://github.com/codebyhelys/cloud_store" target="_blank" rel="noopener" class="card-link" aria-label="Ver repositório no GitHub">
-                        ↗
+                    <span class="card-tag">Arquitetura</span>
+                    <a href="https://github.com/codebyhelys/devarchitect-ai" target="_blank" rel="noopener" class="card-link" aria-label="Ver repositório no GitHub">
+                        Código ↗
                     </a>
                 </div>
-                <h3>CloudStore</h3>
+                <h3>DevArchitect AI</h3>
                 <p>
-                    Aplicação web para gerenciamento de uma loja de roupas: cadastro de
-                    produtos, autenticação de usuário com hash de senha e persistência em
-                    banco relacional via SQLAlchemy.
+                    Plataforma em construção com catálogo de guias de decisão técnica e
+                    recomendações de bibliotecas. Backend em Clean Architecture
+                    (view → service → repository → model) com JWT e Celery, frontend em
+                    Next.js, orquestrado com Docker Compose e NGINX.
                 </p>
                 <ul class="card-stack">
-                    <li>Flask</li>
-                    <li>SQLAlchemy</li>
-                    <li>JavaScript</li>
+                    <li>Django</li>
+                    <li>DRF</li>
+                    <li>Celery</li>
+                    <li>Next.js</li>
+                    <li>Docker</li>
+                    <li>PostgreSQL</li>
                 </ul>
             </article>
 
@@ -180,7 +208,7 @@
                 <div class="card-topo">
                     <span class="card-tag">Automação</span>
                     <a href="https://github.com/codebyhelys/matricula_automatica" target="_blank" rel="noopener" class="card-link" aria-label="Ver repositório no GitHub">
-                        ↗
+                        Código ↗
                     </a>
                 </div>
                 <h3>Automação de Matrículas</h3>
@@ -198,7 +226,7 @@
         </div>
 
         <!-- ESTUDO DE CASO -->
-        <div class="caso reveal">
+        <div class="caso reveal" id="caso">
 
             <div class="caso-cabecalho">
                 <h3>Estudo de caso — Bellas Nail Designer</h3>
@@ -278,9 +306,10 @@ PostgreSQL (produção) · SQLite (desenvolvimento)</code></pre>
                         Calcular a disponibilidade uma vez não basta — dois clientes podem
                         tentar o mesmo horário ao mesmo tempo. Na criação do agendamento eu
                         refaço essa checagem dentro de uma <code>transaction.atomic()</code>
-                        e valido de novo antes de salvar; se o horário foi ocupado nesse
-                        intervalo, a API responde <code>409 Conflict</code> em vez de criar
-                        um agendamento duplicado.
+                        e valido de novo antes de salvar; se o horário já foi ocupado, a API
+                        responde <code>409 Conflict</code> em vez de criar um agendamento
+                        duplicado. Isso fecha a janela de conflito, mas não é um lock — veja
+                        os limites conhecidos abaixo.
                     </p>
                 </div>
 
@@ -302,8 +331,32 @@ PostgreSQL (produção) · SQLite (desenvolvimento)</code></pre>
                         também no Railway, e o frontend Next.js na Vercel. A comunicação
                         entre os dois é só variável de ambiente
                         (<code>NEXT_PUBLIC_API_URL</code>), com CORS restrito ao domínio da
-                        Vercel em produção.
+                        Vercel em produção. Hoje o deploy está desativado; o processo
+                        completo segue documentado no README do repositório.
                     </p>
+                </div>
+
+                <div class="qa qa-full qa-limites">
+                    <h4>Limites conhecidos e o que eu faria a seguir</h4>
+                    <ul>
+                        <li>
+                            <strong>Concorrência:</strong> a checagem dentro do
+                            <code>transaction.atomic()</code> não bloqueia linha nenhuma. Duas
+                            requisições exatamente simultâneas ainda poderiam passar pela mesma
+                            checagem. O próximo passo é um <code>select_for_update()</code> ou
+                            uma constraint no banco para tornar a garantia absoluta.
+                        </li>
+                        <li>
+                            <strong>Profissional único:</strong> o modelo assume uma pessoa
+                            atendendo. Para uma equipe, <code>Appointment</code> e
+                            <code>WorkingHours</code> precisariam de uma FK para o profissional.
+                        </li>
+                        <li>
+                            <strong>Testes:</strong> a lógica de disponibilidade é o coração do
+                            sistema e merece uma suíte própria cobrindo bordas (fim de
+                            expediente, serviços longos, datas bloqueadas).
+                        </li>
+                    </ul>
                 </div>
 
             </div>
@@ -405,14 +458,57 @@ PostgreSQL (produção) · SQLite (desenvolvimento)</code></pre>
             </li>
 
             <li>
-                <span class="linha-tempo-data">Ago 2026 — em andamento</span>
+                <span class="linha-tempo-data">Ago–Set 2026</span>
                 <div class="linha-tempo-conteudo">
                     <h3>Bellas Nail Designer</h3>
-                    <p>Sistema de agendamento real para uma cliente, com autenticação JWT e deploy em produção (Railway + Vercel).</p>
+                    <p>Sistema de agendamento para uma cliente, com autenticação JWT e deploy (Railway + Vercel).</p>
+                </div>
+            </li>
+
+            <li>
+                <span class="linha-tempo-data">Set 2026</span>
+                <div class="linha-tempo-conteudo">
+                    <h3>Avaliações</h3>
+                    <p>Gestão de alunos, disciplinas e avaliações com Django REST e Next.js, autenticação por token e testes no frontend.</p>
                 </div>
             </li>
 
         </ol>
+
+    </section>
+
+    <!-- CONTRATAR -->
+    <section id="contratar" class="contratar">
+
+        <h2 class="section-titulo reveal">Tem um negócio e quer um site ou sistema assim?</h2>
+        <p class="section-sub reveal">
+            Além de buscar minha primeira oportunidade como dev, também desenvolvo projetos
+            sob encomenda para pequenos negócios — como o agendamento da Bellas Nail Designer
+            que você viu acima.
+        </p>
+
+        <div class="contratar-grid reveal">
+
+            <div class="contratar-item">
+                <h3>Site institucional</h3>
+                <p>Uma página pra apresentar seu negócio, com contato direto pelo WhatsApp.</p>
+            </div>
+
+            <div class="contratar-item">
+                <h3>Com agendamento</h3>
+                <p>Cliente marca horário sozinho e você só confirma pelo painel — como o Bellas Nail.</p>
+            </div>
+
+            <div class="contratar-item">
+                <h3>Sistema sob medida</h3>
+                <p>Tem uma necessidade específica do seu negócio? Me conta e vejo o que faz sentido.</p>
+            </div>
+
+        </div>
+
+        <a class="btn btn-primary reveal" href="mailto:gs784409@gmail.com?subject=Quero%20um%20site%20para%20o%20meu%20neg%C3%B3cio">
+            Vamos conversar →
+        </a>
 
     </section>
 
@@ -421,7 +517,8 @@ PostgreSQL (produção) · SQLite (desenvolvimento)</code></pre>
 
         <h2 class="section-titulo reveal">Contato</h2>
         <p class="contato-texto reveal">
-            Interessado em oportunidades na área de desenvolvimento de software.
+            Interessado em oportunidades na área de desenvolvimento de software — ou em
+            contratar um projeto pro seu negócio.
         </p>
 
         <div class="contato-grid reveal">
@@ -453,6 +550,8 @@ PostgreSQL (produção) · SQLite (desenvolvimento)</code></pre>
         </div>
 
     </section>
+
+    </main>
 
     <footer class="rodape">
         <p>Helys Gabriel — 2026</p>
