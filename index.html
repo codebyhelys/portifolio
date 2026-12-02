@@ -6,14 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Helys Gabriel — Desenvolvedor Full Stack Júnior</title>
     <meta name="description" content="Portfólio de Helys Gabriel, desenvolvedor full stack júnior focado em Python, Django, APIs REST e Next.js.">
-    <meta name="theme-color" content="#0a0a0b">
+    <meta name="theme-color" content="#0a120d">
 
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
     <meta property="og:title" content="Helys Gabriel — Desenvolvedor Full Stack Júnior">
     <meta property="og:description" content="APIs REST e sistemas back-end com Python e Django, atuando fullstack com Next.js no frontend. Veja os projetos e estudos de caso.">
 
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0a0b'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='20' font-weight='700' text-anchor='middle' fill='%238b5cf6'%3Eh%3C/text%3E%3C/svg%3E">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a120d'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='20' font-weight='700' text-anchor='middle' fill='%23f2a93b'%3Eh%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="styles.css">
     <script>document.documentElement.classList.add("js");</script>
 </head>
@@ -29,13 +29,13 @@
             <span class="menu-toggle-barras" aria-hidden="true"></span>
         </button>
         <ul class="menu" id="menu">
-            <li><a href="#inicio">Início</a></li>
-            <li><a href="#sobre">Sobre</a></li>
-            <li><a href="#projetos">Projetos</a></li>
-            <li><a href="#stack">Stack</a></li>
-            <li><a href="#experiencia">Experiência</a></li>
-            <li><a href="#contratar">Contratar</a></li>
-            <li><a href="#contato">Contato</a></li>
+            <li><a href="#inicio">/inicio</a></li>
+            <li><a href="#sobre">/sobre</a></li>
+            <li><a href="#projetos">/projetos</a></li>
+            <li><a href="#stack">/stack</a></li>
+            <li><a href="#experiencia">/experiencia</a></li>
+            <li><a href="#contratar">/contratar</a></li>
+            <li><a href="#contato">/contato</a></li>
         </ul>
     </nav>
 
@@ -43,31 +43,55 @@
 
     <!-- HOME -->
     <header id="inicio" class="hero">
-        <img src="./img/helys.jpg" alt="Foto de Helys Gabriel" class="avatar reveal" width="104" height="104" decoding="async">
-        <p class="eyebrow reveal">Olá, eu sou</p>
-        <h1 class="reveal">Helys Gabriel</h1>
-        <p class="role reveal">Desenvolvedor Full Stack Júnior <span class="separador">|</span> Python &amp; Django</p>
-        <p class="tagline reveal">
-            Construo APIs REST e sistemas back-end com Python e Django, atuando fullstack
-            com Next.js no frontend — sempre com foco em arquitetura, performance e
-            código fácil de manter.
-        </p>
-        <div class="hero-acoes reveal">
-            <a class="btn btn-primary" href="https://github.com/codebyhelys" target="_blank" rel="noopener">
-                GitHub
-            </a>
-            <a class="btn btn-outline" href="https://www.linkedin.com/in/helys-gabriel-silva-a5b4903a7/" target="_blank" rel="noopener">
-                LinkedIn
-            </a>
-            <a class="btn btn-ghost" href="#projetos">
-                Ver projetos →
-            </a>
+        <div class="terminal reveal">
+            <div class="terminal-barra">
+                <span class="terminal-dot" aria-hidden="true"></span>
+                <span class="terminal-dot" aria-hidden="true"></span>
+                <span class="terminal-dot" aria-hidden="true"></span>
+                <span class="terminal-titulo">helys@cariri:~</span>
+            </div>
+            <div class="terminal-corpo">
+
+                <p class="terminal-linha"><span class="terminal-prompt">$</span> whoami</p>
+                <div class="terminal-saida terminal-perfil">
+                    <img src="./img/helys.jpg" alt="Foto de Helys Gabriel" class="avatar" width="84" height="84" decoding="async">
+                    <div>
+                        <h1>Helys Gabriel</h1>
+                        <p class="role">Desenvolvedor Full Stack Júnior <span class="separador">|</span> Python &amp; Django</p>
+                    </div>
+                </div>
+
+                <p class="terminal-linha"><span class="terminal-prompt">$</span> cat sobre.txt</p>
+                <p class="terminal-saida tagline">
+                    Construo APIs REST e sistemas back-end com Python e Django, atuando fullstack
+                    com Next.js no frontend — sempre com foco em arquitetura, performance e
+                    código fácil de manter.
+                </p>
+
+                <p class="terminal-linha">
+                    <span class="terminal-prompt">$</span> ./contato.sh --help
+                    <span class="terminal-cursor" aria-hidden="true"></span>
+                </p>
+                <div class="terminal-saida hero-acoes">
+                    <a class="btn btn-primary" href="https://github.com/codebyhelys" target="_blank" rel="noopener">
+                        GitHub
+                    </a>
+                    <a class="btn btn-outline" href="https://www.linkedin.com/in/helys-gabriel-silva-a5b4903a7/" target="_blank" rel="noopener">
+                        LinkedIn
+                    </a>
+                    <a class="btn btn-ghost" href="#projetos">
+                        Ver projetos →
+                    </a>
+                </div>
+
+            </div>
         </div>
     </header>
 
     <!-- SOBRE -->
     <section id="sobre" class="sobre">
 
+        <p class="rota reveal"><span class="metodo metodo-get">GET</span> /sobre</p>
         <h2 class="section-titulo reveal">Sobre mim</h2>
 
         <div class="sobre-grid reveal">
@@ -119,6 +143,7 @@
     <!-- PROJETOS -->
     <section id="projetos" class="projetos">
 
+        <p class="rota reveal"><span class="metodo metodo-get">GET</span> /projetos</p>
         <h2 class="section-titulo reveal">Projetos</h2>
         <p class="section-sub reveal">Projetos reais, com código público no GitHub.</p>
 
@@ -389,6 +414,7 @@ PostgreSQL (produção) · SQLite (desenvolvimento)</code></pre>
     <!-- STACK -->
     <section id="stack" class="stack">
 
+        <p class="rota reveal"><span class="metodo metodo-get">GET</span> /stack</p>
         <h2 class="section-titulo reveal">Stack &amp; Competências</h2>
 
         <div class="stack-grid reveal">
@@ -438,6 +464,7 @@ PostgreSQL (produção) · SQLite (desenvolvimento)</code></pre>
     <!-- EXPERIÊNCIA -->
     <section id="experiencia" class="experiencia">
 
+        <p class="rota reveal"><span class="metodo metodo-get">GET</span> /experiencia</p>
         <h2 class="section-titulo reveal">Experiência</h2>
         <p class="section-sub reveal">
             Ainda não trabalhei profissionalmente como desenvolvedor — o que tenho até
@@ -517,6 +544,7 @@ PostgreSQL (produção) · SQLite (desenvolvimento)</code></pre>
     <!-- CONTRATAR -->
     <section id="contratar" class="contratar">
 
+        <p class="rota reveal"><span class="metodo metodo-post">POST</span> /contratar</p>
         <h2 class="section-titulo reveal">Tem um negócio e quer um site ou sistema assim?</h2>
         <p class="section-sub reveal">
             Além de buscar minha primeira oportunidade como dev, também desenvolvo projetos
@@ -552,6 +580,7 @@ PostgreSQL (produção) · SQLite (desenvolvimento)</code></pre>
     <!-- CONTATO -->
     <section id="contato" class="contato">
 
+        <p class="rota reveal"><span class="metodo metodo-get">GET</span> /contato</p>
         <h2 class="section-titulo reveal">Contato</h2>
         <p class="contato-texto reveal">
             Interessado em oportunidades na área de desenvolvimento de software — ou em
