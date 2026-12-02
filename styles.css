@@ -605,11 +605,27 @@ section, header.hero, footer.rodape{
     color:var(--accent);
 }
 
-.card-link{
+.card-topo-links{
+    display:flex;
+    align-items:center;
+    gap:16px;
+}
+
+.card-link,
+.card-link-site{
     color:var(--text-dim);
     font-family:var(--mono);
     font-size:.78rem;
     transition:color .2s ease;
+}
+
+.card-link-site{
+    position:relative;
+    z-index:2;
+}
+
+.card-link-site:hover{
+    color:var(--text);
 }
 
 .card-link::after{

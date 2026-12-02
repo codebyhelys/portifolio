@@ -153,16 +153,21 @@
             <article class="card-projeto destaque">
                 <div class="card-topo">
                     <span class="card-tag-destaque">Em destaque</span>
-                    <a href="https://github.com/codebyhelys/BellasNailsEsmalteria" target="_blank" rel="noopener" class="card-link" aria-label="Ver repositório no GitHub">
-                        Código ↗
-                    </a>
+                    <div class="card-topo-links">
+                        <a href="https://bellasnails.com.br" target="_blank" rel="noopener" class="card-link-site">
+                            Ver site ↗
+                        </a>
+                        <a href="https://github.com/codebyhelys/BellasNailsEsmalteria" target="_blank" rel="noopener" class="card-link" aria-label="Ver repositório no GitHub">
+                            Código ↗
+                        </a>
+                    </div>
                 </div>
                 <h3>Bellas Nail Designer</h3>
                 <p>
                     Sistema de agendamento completo para uma esmalteria real: cliente marca
                     horário sem precisar criar conta, e a dona tem um painel para confirmar,
-                    cancelar e gerenciar serviços e horários de funcionamento. Deploy na
-                    Railway + Vercel (desativado no momento).
+                    cancelar e gerenciar serviços e horários de funcionamento. Projeto completo
+                    e em produção, usado todos os dias por uma cliente real.
                 </p>
                 <ul class="card-stack">
                     <li>Django</li>
@@ -377,8 +382,10 @@ PostgreSQL (produção) · SQLite (desenvolvimento)</code></pre>
                         também no Railway, e o frontend Next.js na Vercel. A comunicação
                         entre os dois é só variável de ambiente
                         (<code>NEXT_PUBLIC_API_URL</code>), com CORS restrito ao domínio da
-                        Vercel em produção. Hoje o deploy está desativado; o processo
-                        completo segue documentado no README do repositório.
+                        Vercel em produção. Essa foi a primeira versão em produção do projeto;
+                        hoje a cliente usa uma versão mais recente, com infraestrutura própria
+                        — o processo aqui documentado continua valendo como registro de como
+                        foi construído.
                     </p>
                 </div>
 
