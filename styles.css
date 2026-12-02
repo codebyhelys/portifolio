@@ -692,6 +692,12 @@ section, header.hero, footer.rodape{
     margin-bottom:12px;
 }
 
+.caso-cabecalho-links{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
 .caso-cabecalho h3{
     font-size:1.4rem;
     font-weight:600;
